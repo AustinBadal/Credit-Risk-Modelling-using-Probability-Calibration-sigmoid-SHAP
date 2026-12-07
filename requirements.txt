@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+joblib
+pydantic
+# Pin scikit-learn (and xgboost/lightgbm if your model uses them) to the exact
+# versions you trained with, e.g. scikit-learn==1.5.2, or joblib.load may fail.
